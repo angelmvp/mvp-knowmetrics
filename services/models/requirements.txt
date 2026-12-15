@@ -1,0 +1,6 @@
+fastapi>=0.110
+uvicorn>=0.30
+pydantic>=2.6
+numpy>=1.26
+# Fijar una versión exacta cuando se conozca la usada en el entrenamiento (ver docs/02).
+xgboost>=3.2

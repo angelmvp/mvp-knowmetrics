@@ -1,0 +1,10 @@
+{
+  "_nota": "Ejemplo de formato. Los valores son marcadores, NO resultados reales. Una entrada solo se usa si trae confirmed=true. Ver docs/02-stuff-plus-por-liga.md y la decision D-02.",
+  "curveball": {
+    "confirmed": false,
+    "class_values": [0, 0, 0, 0, 0, 0],
+    "orientation": 1,
+    "mean": 0.0,
+    "std": 1.0
+  }
+}

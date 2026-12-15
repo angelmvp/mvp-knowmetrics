@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Entorno y secretos
+.env
+
+# Datos locales (no se suben)
+data/raw/*
+data/clean/*
+data/serving/*
+!data/raw/.gitkeep
+!data/clean/.gitkeep
+!data/serving/.gitkeep
+*.duckdb
+*.parquet
+*.csv
+
+# Notebooks y artefactos
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+Thumbs.db

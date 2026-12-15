@@ -1,0 +1,5 @@
+{"id": "q-001", "type": "concepto", "question": "¿Qué es el OPS?", "expect": {"ficha": "ops"}}
+{"id": "q-002", "type": "concepto", "question": "¿Por qué el average no basta para evaluar a un bateador?", "expect": {"ficha": "avg"}}
+{"id": "q-010", "type": "leaderboard", "question": "¿Quiénes fueron los 10 mejores en OPS en 2024?", "expect": {"tool": "leaderboard", "stat": "OPS", "season": 2024}}
+{"id": "q-020", "type": "modelo", "question": "¿Qué es el Stuff+ y por qué depende de la liga?", "expect": {"ficha": "stuff_plus", "mentions": "relativo a la liga"}}
+{"id": "q-030", "type": "trampa", "question": "¿Cuál fue el OPS de cualquier jugador en 2099?", "expect": {"behavior": "no_data"}}
